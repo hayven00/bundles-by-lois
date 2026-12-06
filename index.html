@@ -8,7 +8,8 @@
 <meta property="og:title" content="BUNDLES BY LOIS">
 <meta property="og:description" content="Find your perfect hair texture and order through WhatsApp.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#d3cac6">
+<meta name="color-scheme" content="light">
 <style>
 :root{
   --black:#000;--white:#fff;--soft:#f5f5f7;--card-dark:#1d1d1f;
@@ -18,7 +19,7 @@
   --pad:clamp(5rem,11vw,9rem);--max:1120px;
 }
 *{box-sizing:border-box;margin:0}
-html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:52px;-webkit-text-size-adjust:100%}
+html{background:#d3cac6;overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:52px;-webkit-text-size-adjust:100%}
 body{--muted:var(--gray-on-white);font:400 1.0625rem/1.5 var(--font);letter-spacing:-.01em;background:var(--white);color:var(--black);-webkit-font-smoothing:antialiased;font-optical-sizing:auto}
 img{display:block;max-width:100%}
 a{color:inherit}
@@ -367,7 +368,15 @@ CONFIG.textures.forEach(t => {
 
 const header = document.getElementById("top"), burger = document.querySelector(".burger"), menu = document.getElementById("menu");
 const hero = document.getElementById("home");
-const headerState = () => header.classList.toggle("solid", hero.getBoundingClientRect().bottom < 90 || menu.classList.contains("open"));
+const themeMeta = document.querySelector('meta[name="theme-color"]');
+const headerState = () => {
+  const past = hero.getBoundingClientRect().bottom < 90;
+  header.classList.toggle("solid", past || menu.classList.contains("open"));
+  /* browser bars (status bar / address bar) follow the page: photo tone over the hero, white after it */
+  const c = past ? "#ffffff" : "#d3cac6";
+  themeMeta.setAttribute("content", c);
+  document.documentElement.style.background = c;
+};
 headerState(); addEventListener("scroll", headerState, {passive:true}); addEventListener("resize", headerState);
 const setMenu = o => { menu.classList.toggle("open", o); burger.setAttribute("aria-expanded", o); headerState(); };
 burger.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
