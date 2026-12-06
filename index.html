@@ -83,6 +83,10 @@ header.solid .menu .btn{background:var(--black);color:var(--white)}
 .edge{position:fixed;top:0;left:0;right:0;z-index:49;pointer-events:none;height:calc(env(safe-area-inset-top,0px) + 28px);background-color:var(--edge,#d3cac6);transition:background-color .35s;
   -webkit-mask-image:linear-gradient(to bottom,#000 0,#000 calc(100% - 28px),transparent 100%);mask-image:linear-gradient(to bottom,#000 0,#000 calc(100% - 28px),transparent 100%)}
 
+/* Soft bottom edge: same idea for the phone's bottom toolbar area */
+.edge-b{position:fixed;left:0;right:0;bottom:0;z-index:49;pointer-events:none;height:calc(env(safe-area-inset-bottom,0px) + 40px);background-color:#fff;
+  -webkit-mask-image:linear-gradient(to top,#000 0,#000 calc(100% - 40px),transparent 100%);mask-image:linear-gradient(to top,#000 0,#000 calc(100% - 40px),transparent 100%)}
+
 /* Image frames */
 .frame{position:relative;overflow:hidden;background:#d2d2d7}
 .frame img{width:100%;height:100%;object-fit:cover}
@@ -164,7 +168,7 @@ header.solid .menu .btn{background:var(--black);color:var(--white)}
 .cta .lead{margin:0 auto 2.2rem;color:var(--gray-on-white)}
 
 /* Footer */
-footer{color:var(--black);padding:3.5rem 0 2rem;font-size:.85rem}
+footer{color:var(--black);padding:3.5rem 0 calc(2rem + env(safe-area-inset-bottom,0px) + 24px);font-size:.85rem}
 .foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem;padding-bottom:2rem;border-bottom:1px solid var(--line-light)}
 @media(max-width:700px){.foot{grid-template-columns:1fr;gap:2rem}}
 footer .logo{font-size:1.1rem}
@@ -206,6 +210,7 @@ footer a:hover{color:var(--black)}
 <body>
 
 <div class="edge" aria-hidden="true"></div>
+<div class="edge-b" aria-hidden="true"></div>
 <header id="top">
   <div class="wrap nav">
     <a class="logo" href="#home" data-brand>BUNDLES BY LOIS</a>
