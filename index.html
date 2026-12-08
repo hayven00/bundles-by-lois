@@ -21,6 +21,8 @@
   --pad:clamp(5rem,11vw,9rem);--max:1120px;
 }
 *{box-sizing:border-box;margin:0}
+html{-webkit-tap-highlight-color:transparent}
+a,button{touch-action:manipulation}
 html{background:#d3cac6;overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:52px;-webkit-text-size-adjust:100%}
 body{--muted:var(--gray-on-white);font:400 1.0625rem/1.5 var(--font);letter-spacing:-.01em;background:var(--white);color:var(--black);-webkit-font-smoothing:antialiased;font-optical-sizing:auto}
 img{display:block;max-width:100%}
@@ -57,7 +59,7 @@ section{padding:var(--pad) 0}
 
 /* Navigation: translucent material, adapts to the section beneath */
 header{position:fixed;top:0;left:0;right:0;z-index:50;height:calc(52px + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);transition:background .35s,color .35s;background:transparent;color:#fff;border:0}
-header.solid{background:rgba(255,255,255,.72);color:var(--black);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px)}
+header.solid{background:rgba(255,255,255,.86);color:var(--black);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:52px}
 .logo{position:relative;z-index:2;font-weight:600;font-size:1rem;letter-spacing:.02em;text-decoration:none}
 .menu{display:flex;align-items:center;gap:1.9rem;list-style:none;padding:0}
@@ -122,7 +124,7 @@ header.solid .menu .btn{background:var(--black);color:var(--white)}
 .hero .actions{justify-content:flex-start}
 .hero .btn-primary{background:#fff;color:#000}
 .hero .btn-primary:hover{background:#d2d2d7}
-.hero .btn-ghost{background:rgba(255,255,255,.2);color:#fff;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.hero .btn-ghost{background:rgba(255,255,255,.24);color:#fff}
 .hero .btn-ghost:hover{background:rgba(255,255,255,.32)}
 @media(max-aspect-ratio:1/1){
   .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;-webkit-mask-image:none;mask-image:none}
@@ -146,7 +148,7 @@ header.solid .menu .btn{background:var(--black);color:var(--white)}
 .rail::-webkit-scrollbar{display:none}
 @property --fl{syntax:"<length>";inherits:false;initial-value:0px}
 @property --fr{syntax:"<length>";inherits:false;initial-value:0px}
-.rail{--fl:0px;--fr:0px;transition:--fl .3s ease,--fr .3s ease;
+html:not(.stack-on) .rail{--fl:0px;--fr:0px;transition:--fl .3s ease,--fr .3s ease;
   -webkit-mask-image:linear-gradient(to right,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%);
   mask-image:linear-gradient(to right,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%)}
 .card{flex:none;width:clamp(240px,68vw,300px);scroll-snap-align:start;background:var(--card-dark);color:var(--white);border-radius:28px;overflow:hidden;display:flex;flex-direction:column}
@@ -166,6 +168,11 @@ header.solid .menu .btn{background:var(--black);color:var(--white)}
 .stack-on .arrows{display:none}
 .stack-on .rail{display:block;position:relative;overflow:visible;padding:0;scroll-snap-type:none;width:100%}
 .stack-on .card{position:absolute;left:0;top:0;width:var(--cw);transform-origin:50% 100%;will-change:transform}
+
+.stack-on .rail::before,.stack-on .rail::after{content:"";position:absolute;top:-12px;bottom:-12px;width:clamp(32px,9vw,120px);z-index:100;pointer-events:none;opacity:0;transition:opacity .3s}
+.stack-on .rail::before{left:0;background:linear-gradient(to right,#fff,rgba(255,255,255,0))}
+.stack-on .rail::after{right:0;background:linear-gradient(to left,#fff,rgba(255,255,255,0))}
+.stack-on .rail.fl::before,.stack-on .rail.fr::after{opacity:1}
 
 /* Features */
 .features{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
@@ -195,7 +202,7 @@ footer a:hover{color:var(--black)}
 .copy{padding-top:1.5rem;padding-right:72px;color:var(--gray-on-white)}
 
 /* Floating WhatsApp */
-.wa{position:fixed;right:max(1rem,env(safe-area-inset-right,0px));bottom:max(1rem,env(safe-area-inset-bottom,0px));z-index:60;width:56px;height:56px;border-radius:50%;background:rgba(29,29,31,.82);color:#fff;-webkit-backdrop-filter:saturate(180%) blur(16px);backdrop-filter:saturate(180%) blur(16px);border:1px solid rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;transition:transform .1s ease-out,background .2s}
+.wa{position:fixed;right:max(1rem,env(safe-area-inset-right,0px));bottom:max(1rem,env(safe-area-inset-bottom,0px));z-index:60;width:56px;height:56px;border-radius:50%;background:rgba(29,29,31,.94);color:#fff;border:1px solid rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center;transition:transform .1s ease-out,background .2s}
 .wa:hover{background:#000}
 .wa:active{transform:scale(.93)}
 .wa svg{width:27px;height:27px;fill:currentColor}
@@ -212,7 +219,7 @@ footer a:hover{color:var(--black)}
 @media(prefers-reduced-transparency:reduce){
   header.solid{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}
   .menu{background:#fff!important}
-  .wa{background:#1d1d1f;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .wa{background:#1d1d1f}
 }
 @media(prefers-contrast:more){
   .card{border:1px solid #fff}
@@ -367,7 +374,7 @@ function frame(el, key, label){
   const ph = () => { el.innerHTML = `<div class="ph"><div>${label}<small>Photo placeholder</small></div></div>`; };
   if(!img.src){ ph(); el.setAttribute("role","img"); el.setAttribute("aria-label",img.alt); return; }
   const i = new Image();
-  i.src = img.src; i.alt = img.alt; i.width = 640; i.height = 700; i.loading = "lazy"; i.decoding = "async";
+  i.src = img.src; i.alt = img.alt; i.width = 640; i.height = 700; i.decoding = "async";
   i.onerror = () => { el.innerHTML=""; ph(); };
   el.appendChild(i);
 }
@@ -391,10 +398,11 @@ CONFIG.textures.forEach(t => {
 
 const header = document.getElementById("top"), burger = document.querySelector(".burger"), menu = document.getElementById("menu");
 const hero = document.getElementById("home");
+let heroH = hero.offsetHeight;
 const themeMeta = document.querySelector('meta[name="theme-color"]');
 let lastPast = null, lastOpen = null;
 const headerState = () => {
-  const past = hero.getBoundingClientRect().bottom < 90;
+  const past = scrollY > heroH - 90;
   const open = menu.classList.contains("open");
   if(past === lastPast && open === lastOpen) return;
   lastPast = past; lastOpen = open;
@@ -406,7 +414,12 @@ const headerState = () => {
   document.documentElement.style.background = c;
   document.documentElement.style.setProperty("--edge", c);
 };
-headerState(); addEventListener("scroll", headerState, {passive:true}); addEventListener("resize", headerState);
+headerState();
+let deckUpdate = null, ticking = false;
+/* one throttled scroll loop for everything (no layout reads while scrolling) */
+addEventListener("scroll", () => { if(!ticking){ ticking = true; requestAnimationFrame(() => { ticking = false; headerState(); if(deckUpdate) deckUpdate(); }); } }, {passive:true});
+const refreshHero = () => { heroH = hero.offsetHeight; lastPast = null; headerState(); };
+addEventListener("resize", refreshHero); addEventListener("load", refreshHero);
 const setMenu = o => { menu.classList.toggle("open", o); burger.setAttribute("aria-expanded", o); document.documentElement.classList.toggle("menu-open", o); headerState(); };
 burger.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
 menu.addEventListener("click", e => { if(e.target.closest("a")) setMenu(false); });
@@ -418,7 +431,7 @@ const rail = document.getElementById("rail"), prev = document.getElementById("pr
 const track = document.getElementById("track"), stage = document.querySelector(".stage"), cards = [...rail.children];
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const fadeW = () => Math.min(120, Math.max(32, innerWidth * .09)) + "px";
-const setFade = (l, r) => { rail.style.setProperty("--fl", l ? fadeW() : "0px"); rail.style.setProperty("--fr", r ? fadeW() : "0px"); };
+const setFade = (l, r) => { if(document.documentElement.classList.contains("stack-on")){ rail.classList.toggle("fl", l); rail.classList.toggle("fr", r); } else { rail.style.setProperty("--fl", l ? fadeW() : "0px"); rail.style.setProperty("--fr", r ? fadeW() : "0px"); } };
 const reduce = matchMedia("(prefers-reduced-motion: reduce)");
 
 function simpleRail(){
@@ -443,13 +456,17 @@ function stackDeck(){
     const cardH = cards[0].offsetHeight;
     rail.style.height = (cardH + 28) + "px";
     track.style.height = (vh * 2.1 + pan) + "px";
-    g = {vw, vh, cw, pan, rowLeft: pan > 0 ? margin : (vw - W) / 2, split: pan > 0 ? .55 : .8};
+    g = {vw, vh, cw, pan, rowLeft: pan > 0 ? margin : (vw - W) / 2, split: pan > 0 ? .55 : .8,
+         top: track.getBoundingClientRect().top + scrollY, range: track.offsetHeight - vh};
+    lastP = -1;
     update();
   };
   const ease = t => t * t * (3 - 2 * t);
   const update = () => {
     const {vw, vh, cw, pan, rowLeft, split} = g;
-    const p = clamp(-track.getBoundingClientRect().top / (track.offsetHeight - vh), 0, 1);
+    const p = clamp((scrollY - g.top) / g.range, 0, 1);
+    if(p === lastP) return;
+    lastP = p;
     const t = ease(clamp(p / split, 0, 1));
     const panP = pan > 0 ? clamp((p - split) / (1 - split), 0, 1) : 0;
     cards.forEach((c, i) => {
@@ -460,15 +477,14 @@ function stackDeck(){
       const y = (1 - t) * Math.abs(mid) * 8;
       const r = (1 - t) * mid * 3;
       const sc = 1 - (1 - t) * i * .03;
-      c.style.transform = `translate3d(${x}px,${y}px,0) rotate(${r}deg) scale(${sc})`;
+      c.style.transform = `translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0) rotate(${r.toFixed(2)}deg) scale(${sc.toFixed(3)})`;
     });
     setFade(pan > 0 && panP * pan > 8 && t > .95, pan > 0 && (1 - panP) * pan > 8 && t > .95);
     const covered = t < .6;
     if(covered !== coveredNow){ coveredNow = covered; cards.forEach((c, i) => { if(i > 0) c.inert = covered; }); } /* hidden cards can't be tabbed to */
   };
-  let coveredNow = null;
-  let tick = false;
-  addEventListener("scroll", () => { if(!tick){ tick = true; requestAnimationFrame(() => { update(); tick = false; }); } }, {passive:true});
+  let coveredNow = null, lastP = -1;
+  deckUpdate = update;
   let lastW = innerWidth;
   addEventListener("resize", () => { if(innerWidth !== lastW){ lastW = innerWidth; layout(); } });
   layout();
@@ -479,6 +495,9 @@ const useDeck = () => !reduce.matches && !shortLandscape.matches;
 useDeck() ? stackDeck() : simpleRail();
 /* switch layouts only when the device setting really changes (e.g. rotating a phone) */
 [reduce, shortLandscape].forEach(m => m.addEventListener("change", () => location.reload()));
+
+/* decode card photos up front so they never pop in while scrolling */
+addEventListener("load", () => rail.querySelectorAll("img").forEach(i => i.decode && i.decode().catch(() => {})));
 
 /* Reveal on scroll */
 const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }}), {threshold:.1}) : null;
