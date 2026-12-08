@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BUNDLES BY LOIS | Hair Bundles &amp; Extensions in Ghana</title>
+<meta name="description" content="Beautiful hair bundles in Curly, Straight, Yaki and Goddess Wave textures. Order directly through WhatsApp or by phone.">
+<meta property="og:title" content="BUNDLES BY LOIS">
+<meta property="og:description" content="Find your perfect hair texture and order through WhatsApp.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#d3cac6">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23000%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-family=%27Helvetica,Arial,sans-serif%27 font-size=%2732%27 font-weight=%27700%27 fill=%27%23fff%27 text-anchor=%27middle%27%3EBL%3C/text%3E%3C/svg%3E">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<link rel="preload" as="image" href="images/hero.webp" fetchpriority="high">
+<style>
+:root{
+  --black:#000;--white:#fff;--soft:#f5f5f7;--card-dark:#1d1d1f;
+  --gray-on-white:#6e6e73;--gray-on-black:#a1a1a6;--line-light:rgba(0,0,0,.12);--line-dark:rgba(255,255,255,.16);
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue","Segoe UI",Roboto,system-ui,sans-serif;
+  --ease:cubic-bezier(.22,.8,.24,1);
+  --pad:clamp(5rem,11vw,9rem);--max:1120px;
+}
+*{box-sizing:border-box;margin:0}
+html{background:#d3cac6;overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:52px;-webkit-text-size-adjust:100%}
+body{--muted:var(--gray-on-white);font:400 1.0625rem/1.5 var(--font);letter-spacing:-.01em;background:var(--white);color:var(--black);-webkit-font-smoothing:antialiased;font-optical-sizing:auto}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 max(1.25rem,env(safe-area-inset-left,0px))}
+:focus-visible{outline:2px solid #0071e3;outline-offset:3px}
+
+/* Type: tighter tracking as size grows, tighter leading */
+h1,h2,h3{font-weight:600}
+h1{font-size:clamp(3rem,9vw,6.5rem);line-height:1.02;letter-spacing:-.04em}
+h2{font-size:clamp(2.2rem,6vw,4rem);line-height:1.05;letter-spacing:-.035em}
+h3{font-size:1.5rem;line-height:1.15;letter-spacing:-.02em}
+.eyebrow{font-size:.95rem;font-weight:600;letter-spacing:0;margin-bottom:.8rem}
+.lead{font-size:clamp(1.15rem,2.2vw,1.5rem);line-height:1.35;letter-spacing:-.015em;max-width:38rem}
+
+/* Themes */
+.light{--muted:var(--gray-on-white)}
+.dark{color:var(--white);--muted:var(--gray-on-black)}
+.muted{color:var(--muted)}
+section{padding:var(--pad) 0}
+
+/* Buttons: pill, feedback on press */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.65rem 1.4rem;border-radius:980px;font:500 1rem var(--font);letter-spacing:-.01em;text-decoration:none;border:0;cursor:pointer;transition:background .2s,transform .1s ease-out,opacity .2s}
+.btn:active{transform:scale(.96)}
+.btn-primary{background:var(--black);color:var(--white)}
+.btn-primary:hover{background:#3a3a3c}
+.dark .btn-primary{background:var(--white);color:var(--black)}
+.dark .btn-primary:hover{background:#d2d2d7}
+.btn-ghost{background:var(--soft);color:var(--black)}
+.btn-ghost:hover{background:#e8e8ed}
+.dark .btn-ghost{background:var(--card-dark);color:var(--white)}
+.dark .btn-ghost:hover{background:#2c2c2e}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center}
+
+/* Navigation: translucent material, adapts to the section beneath */
+header{position:fixed;top:0;left:0;right:0;z-index:50;height:calc(52px + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);transition:background .35s,color .35s;background:transparent;color:#fff;border:0}
+header.solid{background:rgba(255,255,255,.72);color:var(--black);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:52px}
+.logo{position:relative;z-index:2;font-weight:600;font-size:1rem;letter-spacing:.02em;text-decoration:none}
+.menu{display:flex;align-items:center;gap:1.9rem;list-style:none;padding:0}
+.menu a{text-decoration:none;font-size:.82rem;letter-spacing:-.005em;opacity:.8;transition:opacity .2s}
+.menu a:hover{opacity:1}
+.menu .btn{min-height:30px;padding:.3rem .95rem;font-size:.82rem;opacity:1;background:var(--white);color:var(--black)}
+header.solid .menu .btn{background:var(--black);color:var(--white)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:inherit;margin-right:-.7rem}
+.burger span{display:block;width:18px;height:1.5px;background:currentColor;margin:5px auto;transition:transform .35s var(--ease),opacity .2s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(3.25px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){transform:translateY(-3.25px) rotate(-45deg)}
+.menu-only-mobile{display:none}
+@media(max-width:760px){
+  .burger{display:block;position:relative;z-index:2}
+  header.menu-open{background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none;color:#fff}
+  .menu{position:absolute;top:0;left:0;right:0;height:100vh;height:100dvh;z-index:1;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;
+    padding:calc(52px + env(safe-area-inset-top,0px) + 2.2rem) 1.5rem calc(1.5rem + env(safe-area-inset-bottom,0px));
+    background:rgba(0,0,0,.9);color:#fff;-webkit-backdrop-filter:saturate(180%) blur(30px);backdrop-filter:saturate(180%) blur(30px);
+    opacity:0;visibility:hidden;transition:opacity .35s var(--ease),visibility 0s .35s;overflow-y:auto}
+  .menu.open{display:flex;opacity:1;visibility:visible;transition:opacity .35s var(--ease),visibility 0s}
+  .menu li{opacity:0;transform:translateY(14px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+  .menu.open li{opacity:1;transform:none}
+  .menu.open li:nth-child(1){transition-delay:.06s}.menu.open li:nth-child(2){transition-delay:.11s}.menu.open li:nth-child(3){transition-delay:.16s}.menu.open li:nth-child(4){transition-delay:.22s}.menu.open li:nth-child(5){transition-delay:.28s}
+  .menu a:not(.btn){display:block;padding:.55rem 0;font-size:clamp(2.1rem,10vw,2.8rem);font-weight:600;letter-spacing:-.035em;line-height:1.15;opacity:1;color:#fff}
+  .menu a:not(.btn):active{opacity:.6}
+  .menu .menu-cta{margin-top:auto;padding-top:2rem}
+  .menu .btn,header.solid .menu .btn{width:100%;min-height:54px;font-size:1.05rem;background:#fff;color:#000}
+  .menu .menu-only-mobile{display:block;margin-top:1.4rem;text-align:center}
+  .menu .menu-only-mobile a:not(.btn){display:inline;padding:0;font-size:.95rem;font-weight:400;letter-spacing:-.01em;color:var(--gray-on-black)}
+  html.menu-open{overflow:hidden}
+  html.menu-open .wa{opacity:0;pointer-events:none}
+}
+
+/* Soft top edge: tints the phone's status-bar area to match the page so there is no hard line */
+.edge{position:fixed;top:0;left:0;right:0;z-index:49;pointer-events:none;height:calc(env(safe-area-inset-top,0px) + 28px);background-color:var(--edge,#d3cac6);transition:background-color .35s;
+  -webkit-mask-image:linear-gradient(to bottom,#000 0,#000 calc(100% - 28px),transparent 100%);mask-image:linear-gradient(to bottom,#000 0,#000 calc(100% - 28px),transparent 100%)}
+
+/* Soft bottom edge: same idea for the phone's bottom toolbar area */
+.edge-b{position:fixed;left:0;right:0;bottom:0;z-index:49;pointer-events:none;height:calc(env(safe-area-inset-bottom,0px) + 40px);background-color:#fff;
+  -webkit-mask-image:linear-gradient(to top,#000 0,#000 calc(100% - 40px),transparent 100%);mask-image:linear-gradient(to top,#000 0,#000 calc(100% - 40px),transparent 100%)}
+
+@media(hover:hover) and (pointer:fine){.edge,.edge-b{display:none}}
+
+/* Image frames */
+.frame{position:relative;overflow:hidden;background:#d2d2d7}
+.frame img{width:100%;height:100%;object-fit:cover}
+.frame .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:1rem;font:600 1.4rem var(--font);letter-spacing:-.02em;color:#3a3a3c;background:linear-gradient(160deg,#e8e8ed,#c7c7cc)}
+.frame .ph small{display:block;font:400 .75rem var(--font);margin-top:.3rem;color:#515154}
+
+/* Hero: photo background, text on top, bottom fades into the page */
+.hero{--herobg:#d3cac6;position:relative;min-height:max(640px,100svh);padding:0;display:flex;align-items:flex-end;background:var(--herobg);color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{position:absolute;right:0;top:0;height:100%;width:auto;max-width:none;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 24%);mask-image:linear-gradient(to right,transparent 0,#000 24%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.7),rgba(0,0,0,.38) 45%,rgba(0,0,0,0) 72%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:min(220px,28%);z-index:1;background:linear-gradient(to bottom,rgba(255,255,255,0),var(--white))}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:calc(52px + 4rem);padding-bottom:clamp(8rem,22vh,12rem)}
+.hero-copy{max-width:640px}
+.hero h1{font-size:clamp(2.3rem,10.5vw,3.4rem)}
+@media(min-width:700px){.hero h1{font-size:clamp(3rem,6vw,5rem)}.hero h1 .gray{white-space:nowrap}}
+.hero h1 .gray{color:rgba(255,255,255,.7)}
+.hero .lead{font-size:clamp(1rem,2.2vw,1.35rem);margin:1.2rem 0 1.6rem;color:rgba(255,255,255,.88)}
+.hero .actions{justify-content:flex-start}
+.hero .btn-primary{background:#fff;color:#000}
+.hero .btn-primary:hover{background:#d2d2d7}
+.hero .btn-ghost{background:rgba(255,255,255,.2);color:#fff;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.hero .btn-ghost:hover{background:rgba(255,255,255,.32)}
+@media(max-aspect-ratio:1/1){
+  .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;-webkit-mask-image:none;mask-image:none}
+  .hero::before{background:linear-gradient(0deg,rgba(0,0,0,.82),rgba(0,0,0,.5) 50%,rgba(0,0,0,.05) 85%)}
+}
+
+/* Collections: swipeable carousel */
+.head{text-align:center;margin:0 auto clamp(3rem,6vw,4.5rem)}
+.head .lead{margin:1.1rem auto 0;color:var(--muted)}
+.rail-head{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem;margin-bottom:clamp(2rem,4vw,3rem)}
+.rail-head .lead{margin-top:1rem;color:var(--gray-on-white)}
+.arrows{display:flex;gap:.6rem;flex:none}
+.arrow{width:44px;height:44px;border-radius:50%;border:0;background:var(--soft);color:var(--black);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s,transform .1s ease-out,opacity .2s}
+.arrow:hover{background:#e8e8ed}
+.arrow:active{transform:scale(.92)}
+.arrow:disabled{opacity:.35;cursor:default}
+.arrow svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:700px){.arrows{display:none}}
+.rail{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+  padding:0 max(1.25rem,calc((100vw - var(--max))/2 + 1.25rem)) 1rem;scroll-padding-inline:max(1.25rem,calc((100vw - var(--max))/2 + 1.25rem))}
+.rail::-webkit-scrollbar{display:none}
+@property --fl{syntax:"<length>";inherits:false;initial-value:0px}
+@property --fr{syntax:"<length>";inherits:false;initial-value:0px}
+.rail{--fl:0px;--fr:0px;transition:--fl .3s ease,--fr .3s ease;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%);
+  mask-image:linear-gradient(to right,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%)}
+.card{flex:none;width:clamp(240px,68vw,300px);scroll-snap-align:start;background:var(--card-dark);color:var(--white);border-radius:28px;overflow:hidden;display:flex;flex-direction:column}
+.card .frame{aspect-ratio:1/1.05}
+.card-body{padding:1.2rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:1.5rem;margin-bottom:.35rem}
+.card p{font-size:.95rem;line-height:1.4;color:var(--gray-on-black);margin-bottom:1.1rem;flex:1}
+.card .btn{width:100%;background:#fff;color:#000}
+.card .btn:hover{background:#d2d2d7}
+/* Overlapping deck that unfolds on scroll (enabled by script) */
+#collections{padding:0}
+.stage{padding:var(--pad) 0}
+.stack-on .stage{position:sticky;top:0;height:100vh;height:100svh;padding:calc(52px + 1.5rem) 0 1.5rem;display:flex;flex-direction:column;justify-content:center;gap:clamp(1rem,3vh,2.2rem);overflow:hidden}
+.stack-on .rail-head{margin-bottom:0;width:100%}
+.stack-on .rail-head h2{font-size:clamp(2rem,4.6vw,3.2rem)}
+.stack-on .rail-head .lead{font-size:1.05rem;margin-top:.6rem}
+.stack-on .arrows{display:none}
+.stack-on .rail{display:block;position:relative;overflow:visible;padding:0;scroll-snap-type:none;width:100%}
+.stack-on .card{position:absolute;left:0;top:0;width:var(--cw);transform-origin:50% 100%;will-change:transform}
+
+/* Features */
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+@media(max-width:900px){.features{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.features{grid-template-columns:1fr}}
+.feature{border-top:1px solid var(--line-light);padding:1.6rem .2rem 0}
+.feature svg{width:36px;height:36px;stroke:var(--black);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;margin-bottom:2rem}
+.feature h3{font-size:1.3rem;margin-bottom:.5rem}
+.feature p{font-size:.95rem;line-height:1.45;color:var(--gray-on-white)}
+
+/* CTA */
+.cta{text-align:center}
+.cta h2{margin-bottom:1rem}
+.cta .lead{margin:0 auto 2.2rem;color:var(--gray-on-white)}
+
+/* Footer */
+footer{color:var(--black);padding:3.5rem 0 calc(2rem + env(safe-area-inset-bottom,0px) + 24px);font-size:.85rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem;padding-bottom:2rem;border-bottom:1px solid var(--line-light)}
+@media(max-width:700px){.foot{grid-template-columns:1fr;gap:2rem}}
+footer .logo{font-size:1.1rem}
+footer p{color:var(--gray-on-white)}
+footer h4{font-size:.85rem;font-weight:600;margin-bottom:.8rem}
+footer ul{list-style:none;padding:0}
+footer li{margin-bottom:.5rem}
+footer a{text-decoration:none;color:var(--gray-on-white);transition:color .2s}
+footer a:hover{color:var(--black)}
+.copy{padding-top:1.5rem;padding-right:72px;color:var(--gray-on-white)}
+
+/* Floating WhatsApp */
+.wa{position:fixed;right:max(1rem,env(safe-area-inset-right,0px));bottom:max(1rem,env(safe-area-inset-bottom,0px));z-index:60;width:56px;height:56px;border-radius:50%;background:rgba(29,29,31,.82);color:#fff;-webkit-backdrop-filter:saturate(180%) blur(16px);backdrop-filter:saturate(180%) blur(16px);border:1px solid rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;transition:transform .1s ease-out,background .2s}
+.wa:hover{background:#000}
+.wa:active{transform:scale(.93)}
+.wa svg{width:27px;height:27px;fill:currentColor}
+
+/* Motion */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{transform:none;transition:opacity .25s ease}
+  .card:hover{transform:none}
+  .menu li{transform:none!important}
+}
+@media(prefers-reduced-transparency:reduce){
+  header.solid{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .menu{background:#fff!important}
+  .wa{background:#1d1d1f;-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+@media(prefers-contrast:more){
+  .card{border:1px solid #fff}
+  .feature{border:1px solid #000}
+  .light .btn-ghost{border:1px solid #000}
+}
+</style>
+</head>
+<body>
+
+<div class="edge" aria-hidden="true"></div>
+<div class="edge-b" aria-hidden="true"></div>
+<header id="top">
+  <div class="wrap nav">
+    <a class="logo" href="#home" data-brand>BUNDLES BY LOIS</a>
+    <button class="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="#collections">Textures</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="menu-cta"><a class="btn" data-wa="general" href="#" target="_blank" rel="noopener">Order Now</a></li>
+      <li class="menu-only-mobile"><a data-tel href="#">0240683934</a> &nbsp;·&nbsp; <a data-snap href="#" target="_blank" rel="noopener">Snapchat</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-bg"><img src="images/hero.webp" alt="Woman with long, voluminous curly hair extensions" width="1100" height="1203" fetchpriority="high" decoding="async" onerror="this.remove()"></div>
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1>Your Hair.<br>Your Beauty.<br><span class="gray">Your Statement.</span></h1>
+        <p class="lead">Discover beautiful hair textures designed to complement your style. From sleek straight looks to gorgeous curls, find the perfect texture for every occasion.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#collections">Explore Collections</a>
+          <a class="btn btn-ghost" data-wa="general" href="#" target="_blank" rel="noopener">Order Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="collections">
+    <div class="track" id="track">
+      <div class="stage">
+        <div class="wrap rail-head reveal">
+          <div>
+            <h2>Find Your<br>Perfect Texture.</h2>
+            <p class="lead">Explore our selection of hair textures and find the look that speaks to you.</p>
+          </div>
+          <div class="arrows">
+            <button class="arrow" id="prev" aria-label="Previous texture"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <button class="arrow" id="next" aria-label="Next texture"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+        </div>
+        <div class="rail" id="rail" role="region" aria-label="Hair textures" tabindex="0"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="head reveal"><h2>Made simple.<br><span class="muted">Made personal.</span></h2></div>
+      <div class="features">
+        <div class="feature reveal">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 4c0 8 6 10 6 14s-4 6-4 10M14 4c0 8 6 10 6 14s-4 6-4 10M22 4c0 8 6 10 6 14s-4 6-4 10"/></svg>
+          <h3>Beautiful Textures</h3><p>Four distinct textures to suit your look and your occasion.</p>
+        </div>
+        <div class="feature reveal">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4l3.1 8.4L28 13l-7 5.6L23.3 27 16 22.2 8.7 27 11 18.6 4 13l8.9-.6z"/></svg>
+          <h3>Style &amp; Confidence</h3><p>Hair that helps you express your style, your way.</p>
+        </div>
+        <div class="feature reveal">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 7h22v14H14l-6 5v-5H5z"/><path d="M11 12h10M11 16h6"/></svg>
+          <h3>Easy Ordering</h3><p>Tap a button and send your order request straight on WhatsApp.</p>
+        </div>
+        <div class="feature reveal">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="11" r="5"/><path d="M6 27c0-5.5 4.5-9 10-9s10 3.5 10 9"/></svg>
+          <h3>Personal Assistance</h3><p>Speak directly with us by chat or phone for help choosing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap reveal">
+      <h2>Ready for Your Next Look?</h2>
+      <p class="lead">Find your favourite texture and let’s get your order started.</p>
+      <a class="btn btn-primary" data-wa="general" href="#" target="_blank" rel="noopener">Shop Your Favourite Texture</a>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <p class="logo" data-brand style="color:var(--black);margin-bottom:.8rem">BUNDLES BY LOIS</p>
+        <p style="max-width:20rem">Hair bundles and extensions. Contact us to place your order.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a data-tel href="#">0240683934</a></li>
+          <li><a data-wa="general" href="#" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a data-snap href="#" target="_blank" rel="noopener">Snapchat: @lois.gyebi</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#home">Home</a></li><li><a href="#collections">Textures</a></li>
+          <li><a href="#why">Why Us</a></li><li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span id="yr"></span> <span data-brand>BUNDLES BY LOIS</span>. All rights reserved.</p>
+  </div>
+</footer>
+
+<a class="wa" data-wa="general" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.500-.7-2.500-1.300-3.400-2.900-.3-.5.3-.5.8-1.500.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.8-1 1.700-.9 2.700.2 1.100.8 2.100 1.600 3 1.500 1.700 2.900 2.500 4.800 3.100.7.2 1.200.2 1.700.1.500-.1 1.600-.7 1.800-1.300.2-.6.2-1.100.2-1.200-.1-.1-.3-.2-.5-.3z"/></svg>
+</a>
+
+<script>
+/* ===== EASY-TO-EDIT SETTINGS ===== */
+const IMG = "images/";
+const CONFIG = {
+  brand: "BUNDLES BY LOIS",
+  phoneLocal: "0240683934",
+  phoneIntl: "233240683934",
+  snapchat: "lois.gyebi",
+  /* Paste a photo URL (or a local path like "images/yaki.jpg") into any empty slot.
+     Empty slots show a placeholder automatically. */
+  images: {
+    hero:  { src: IMG + "hero.webp", alt: "Woman with long, voluminous curly hair extensions" },
+    curly: { src: IMG + "curly.webp", alt: "Woman with long, voluminous curly hair" },
+    straight: { src: IMG + "straight.webp", alt: "Woman with long, sleek straight hair in a high ponytail" },
+    yaki: { src: IMG + "yaki.webp", alt: "Woman with long, silky Yaki hair worn down" },
+    goddess: { src: IMG + "goddess.webp", alt: "Woman with long, flowing Goddess Wave hair in a high ponytail" }
+  },
+  textures: [
+    { key: "curly", name: "Curly", text: "Soft, bouncy curls for a full, playful look." },
+    { key: "straight", name: "Straight", text: "Sleek, smooth strands for a polished finish." },
+    { key: "yaki", name: "Yaki", text: "A natural, relaxed-straight feel with subtle texture." },
+    { key: "goddess", name: "Goddess Wave", text: "Romantic, flowing waves with effortless movement." }
+  ]
+};
+/* =================================== */
+
+const wa = msg => `https://wa.me/${CONFIG.phoneIntl}?text=${encodeURIComponent(msg)}`;
+
+function frame(el, key, label){
+  const img = CONFIG.images[key];
+  const ph = () => { el.innerHTML = `<div class="ph"><div>${label}<small>Photo placeholder</small></div></div>`; };
+  if(!img.src){ ph(); el.setAttribute("role","img"); el.setAttribute("aria-label",img.alt); return; }
+  const i = new Image();
+  i.src = img.src; i.alt = img.alt; i.width = 640; i.height = 700; i.loading = "lazy"; i.decoding = "async";
+  i.onerror = () => { el.innerHTML=""; ph(); };
+  el.appendChild(i);
+}
+
+document.querySelectorAll("[data-brand]").forEach(e => e.textContent = CONFIG.brand);
+document.querySelectorAll("[data-wa=general]").forEach(a => a.href = wa("Hi Lois, I'd like to place an order."));
+document.querySelectorAll("[data-tel]").forEach(a => { a.href = "tel:+" + CONFIG.phoneIntl; a.textContent = CONFIG.phoneLocal; });
+document.querySelectorAll("[data-snap]").forEach(a => a.href = "https://www.snapchat.com/add/" + CONFIG.snapchat);
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+const grid = document.getElementById("rail");
+CONFIG.textures.forEach(t => {
+  const card = document.createElement("article");
+  card.className = "card";
+  card.innerHTML = `<div class="frame"></div>
+    <div class="card-body"><h3>${t.name}</h3><p>${t.text}</p>
+    <a class="btn btn-primary" target="_blank" rel="noopener" href="${wa(`Hi Lois, I'd like to order the ${t.name} texture.`)}" aria-label="Order ${t.name} texture on WhatsApp">Order This Texture</a></div>`;
+  grid.appendChild(card);
+  frame(card.querySelector(".frame"), t.key, t.name);
+});
+
+const header = document.getElementById("top"), burger = document.querySelector(".burger"), menu = document.getElementById("menu");
+const hero = document.getElementById("home");
+const themeMeta = document.querySelector('meta[name="theme-color"]');
+let lastPast = null, lastOpen = null;
+const headerState = () => {
+  const past = hero.getBoundingClientRect().bottom < 90;
+  const open = menu.classList.contains("open");
+  if(past === lastPast && open === lastOpen) return;
+  lastPast = past; lastOpen = open;
+  header.classList.toggle("solid", past && !open);
+  header.classList.toggle("menu-open", open);
+  /* browser bars (status bar / address bar) follow the page: photo tone over the hero, white after it */
+  const c = past ? "#ffffff" : "#d3cac6";
+  themeMeta.setAttribute("content", c);
+  document.documentElement.style.background = c;
+  document.documentElement.style.setProperty("--edge", c);
+};
+headerState(); addEventListener("scroll", headerState, {passive:true}); addEventListener("resize", headerState);
+const setMenu = o => { menu.classList.toggle("open", o); burger.setAttribute("aria-expanded", o); document.documentElement.classList.toggle("menu-open", o); headerState(); };
+burger.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
+menu.addEventListener("click", e => { if(e.target.closest("a")) setMenu(false); });
+addEventListener("keydown", e => { if(e.key==="Escape") setMenu(false); });
+
+/* Carousel (fallback) + scroll-driven unfolding deck */
+const rail = document.getElementById("rail"), prev = document.getElementById("prev"), next = document.getElementById("next");
+const track = document.getElementById("track"), stage = document.querySelector(".stage"), cards = [...rail.children];
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const fadeW = () => Math.min(120, Math.max(32, innerWidth * .09)) + "px";
+const setFade = (l, r) => { rail.style.setProperty("--fl", l ? fadeW() : "0px"); rail.style.setProperty("--fr", r ? fadeW() : "0px"); };
+const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+
+function simpleRail(){
+  const step = () => cards[0].offsetWidth + 16;
+  const edges = () => { setFade(rail.scrollLeft > 8, rail.scrollLeft + rail.clientWidth < rail.scrollWidth - 8); prev.disabled = rail.scrollLeft < 8; next.disabled = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 8; };
+  prev.addEventListener("click", () => rail.scrollBy({left:-step(), behavior:"smooth"}));
+  next.addEventListener("click", () => rail.scrollBy({left:step(), behavior:"smooth"}));
+  rail.addEventListener("scroll", edges, {passive:true}); addEventListener("resize", edges); edges();
+  rail.addEventListener("keydown", e => { if(e.key==="ArrowRight") next.click(); if(e.key==="ArrowLeft") prev.click(); });
+}
+
+function stackDeck(){
+  document.documentElement.classList.add("stack-on");
+  cards.forEach((c, i) => c.style.zIndex = cards.length - i);
+  const n = cards.length, gap = 16, margin = 20;
+  let g = {};
+  const layout = () => {
+    const vw = innerWidth, vh = stage.offsetHeight; /* stage is 100svh: stable when the phone toolbar shows or hides */
+    const cw = clamp(Math.min(vh * .29, vw * .7), 200, 290);
+    rail.style.setProperty("--cw", cw + "px");
+    const W = n * cw + (n - 1) * gap, pan = Math.max(0, W - (vw - 2 * margin));
+    const cardH = cards[0].offsetHeight;
+    rail.style.height = (cardH + 28) + "px";
+    track.style.height = (vh * 2.1 + pan) + "px";
+    g = {vw, vh, cw, pan, rowLeft: pan > 0 ? margin : (vw - W) / 2, split: pan > 0 ? .55 : .8};
+    update();
+  };
+  const ease = t => t * t * (3 - 2 * t);
+  const update = () => {
+    const {vw, vh, cw, pan, rowLeft, split} = g;
+    const p = clamp(-track.getBoundingClientRect().top / (track.offsetHeight - vh), 0, 1);
+    const t = ease(clamp(p / split, 0, 1));
+    const panP = pan > 0 ? clamp((p - split) / (1 - split), 0, 1) : 0;
+    cards.forEach((c, i) => {
+      const mid = i - (n - 1) / 2;
+      const stackX = (vw - cw) / 2 + mid * 10;
+      const rowX = rowLeft + i * (cw + gap) - panP * pan;
+      const x = stackX + (rowX - stackX) * t;
+      const y = (1 - t) * Math.abs(mid) * 8;
+      const r = (1 - t) * mid * 3;
+      const sc = 1 - (1 - t) * i * .03;
+      c.style.transform = `translate3d(${x}px,${y}px,0) rotate(${r}deg) scale(${sc})`;
+    });
+    setFade(pan > 0 && panP * pan > 8 && t > .95, pan > 0 && (1 - panP) * pan > 8 && t > .95);
+    const covered = t < .6;
+    if(covered !== coveredNow){ coveredNow = covered; cards.forEach((c, i) => { if(i > 0) c.inert = covered; }); } /* hidden cards can't be tabbed to */
+  };
+  let coveredNow = null;
+  let tick = false;
+  addEventListener("scroll", () => { if(!tick){ tick = true; requestAnimationFrame(() => { update(); tick = false; }); } }, {passive:true});
+  let lastW = innerWidth;
+  addEventListener("resize", () => { if(innerWidth !== lastW){ lastW = innerWidth; layout(); } });
+  layout();
+  addEventListener("load", layout);
+}
+const shortLandscape = matchMedia("(orientation: landscape) and (max-height: 600px)");
+const useDeck = () => !reduce.matches && !shortLandscape.matches;
+useDeck() ? stackDeck() : simpleRail();
+/* switch layouts only when the device setting really changes (e.g. rotating a phone) */
+[reduce, shortLandscape].forEach(m => m.addEventListener("change", () => location.reload()));
+
+/* Reveal on scroll */
+const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }}), {threshold:.1}) : null;
+document.querySelectorAll(".reveal").forEach(el => io ? io.observe(el) : el.classList.add("in"));
+</script>
+</body>
+</html>
