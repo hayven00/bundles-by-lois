@@ -8,7 +8,7 @@
 <meta property="og:title" content="BUNDLES BY LOIS">
 <meta property="og:description" content="Find your perfect hair texture and order through WhatsApp.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#d3cac6">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23000%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-family=%27Helvetica,Arial,sans-serif%27 font-size=%2732%27 font-weight=%27700%27 fill=%27%23fff%27 text-anchor=%27middle%27%3EBL%3C/text%3E%3C/svg%3E">
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
@@ -23,7 +23,7 @@
 *{box-sizing:border-box;margin:0}
 html{-webkit-tap-highlight-color:transparent}
 a,button{touch-action:manipulation}
-html{background:#fff;overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:52px;-webkit-text-size-adjust:100%}
+html{background:#d3cac6;overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:52px;-webkit-text-size-adjust:100%}
 body{--muted:var(--gray-on-white);font:400 1.0625rem/1.5 var(--font);letter-spacing:-.01em;background:var(--white);color:var(--black);-webkit-font-smoothing:antialiased;font-optical-sizing:auto}
 img{display:block;max-width:100%}
 a{color:inherit}
@@ -58,14 +58,15 @@ section{padding:var(--pad) 0}
 .actions{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center}
 
 /* Navigation: translucent material, adapts to the section beneath */
-header{position:fixed;top:0;left:0;right:0;z-index:50;height:calc(52px + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);transition:background .35s,color .35s;background:transparent;color:var(--black);border:0}
+header{position:fixed;top:0;left:0;right:0;z-index:50;height:calc(52px + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);transition:background .35s,color .35s;background:transparent;color:#fff;border:0}
 header.solid{background:rgba(255,255,255,.86);color:var(--black);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:52px}
 .logo{position:relative;z-index:2;font-weight:600;font-size:1rem;letter-spacing:.02em;text-decoration:none}
 .menu{display:flex;align-items:center;gap:1.9rem;list-style:none;padding:0}
 .menu a{text-decoration:none;font-size:.82rem;letter-spacing:-.005em;opacity:.8;transition:opacity .2s}
 .menu a:hover{opacity:1}
-.menu .btn{min-height:30px;padding:.3rem .95rem;font-size:.82rem;opacity:1;background:var(--black);color:var(--white)}
+.menu .btn{min-height:30px;padding:.3rem .95rem;font-size:.82rem;opacity:1;background:var(--white);color:var(--black)}
+header.solid .menu .btn{background:var(--black);color:var(--white)}
 .burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:inherit;margin-right:-.7rem}
 .burger span{display:block;width:18px;height:1.5px;background:currentColor;margin:5px auto;transition:transform .35s var(--ease),opacity .2s}
 .burger[aria-expanded=true] span:nth-child(1){transform:translateY(3.25px) rotate(45deg)}
@@ -93,7 +94,7 @@ header.solid{background:rgba(255,255,255,.86);color:var(--black);-webkit-backdro
 }
 
 /* Soft top edge: tints the phone's status-bar area to match the page so there is no hard line */
-.edge{position:fixed;top:0;left:0;right:0;z-index:49;pointer-events:none;height:calc(env(safe-area-inset-top,0px) + 28px);background-color:#fff;
+.edge{position:fixed;top:0;left:0;right:0;z-index:49;pointer-events:none;height:calc(env(safe-area-inset-top,0px) + 28px);background-color:var(--edge,#d3cac6);transition:background-color .35s;
   -webkit-mask-image:linear-gradient(to bottom,#000 0,#000 calc(100% - 28px),transparent 100%);mask-image:linear-gradient(to bottom,#000 0,#000 calc(100% - 28px),transparent 100%)}
 
 /* Soft bottom edge: same idea for the phone's bottom toolbar area */
@@ -114,7 +115,6 @@ header.solid{background:rgba(255,255,255,.86);color:var(--black);-webkit-backdro
 /* Hero: photo background, text on top, bottom fades into the page */
 .hero{--herobg:#d3cac6;position:relative;min-height:max(640px,100svh);padding:0;display:flex;align-items:flex-end;background:var(--herobg);color:#fff;overflow:hidden}
 .hero-bg{position:absolute;inset:0}
-.hero-bg::after{content:"";position:absolute;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 170px);z-index:1;pointer-events:none;background:linear-gradient(to bottom,#fff 0,rgba(255,255,255,.92) 28%,rgba(255,255,255,.45) 62%,rgba(255,255,255,0) 100%)}
 .hero-bg img{position:absolute;right:0;top:0;height:100%;width:auto;max-width:none;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 24%);mask-image:linear-gradient(to right,transparent 0,#000 24%)}
 .hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.7),rgba(0,0,0,.38) 45%,rgba(0,0,0,0) 72%)}
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:min(220px,28%);z-index:1;background:linear-gradient(to bottom,rgba(255,255,255,0),var(--white))}
@@ -404,6 +404,7 @@ CONFIG.textures.forEach(t => {
 const header = document.getElementById("top"), burger = document.querySelector(".burger"), menu = document.getElementById("menu");
 const hero = document.getElementById("home");
 let heroH = hero.offsetHeight;
+const themeMeta = document.querySelector('meta[name="theme-color"]');
 let lastPast = null, lastOpen = null;
 const headerState = () => {
   const past = scrollY > heroH - 90;
@@ -412,6 +413,11 @@ const headerState = () => {
   lastPast = past; lastOpen = open;
   header.classList.toggle("solid", past && !open);
   header.classList.toggle("menu-open", open);
+  /* browser bars (status bar / address bar) follow the page: photo tone over the hero, white after it */
+  const c = past ? "#ffffff" : "#d3cac6";
+  themeMeta.setAttribute("content", c);
+  document.documentElement.style.background = c;
+  document.documentElement.style.setProperty("--edge", c);
 };
 headerState();
 let deckUpdate = null, ticking = false;
